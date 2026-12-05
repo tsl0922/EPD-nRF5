@@ -9,7 +9,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install MSYS2
         uses: msys2/setup-msys2@v2
         with:
@@ -19,7 +19,7 @@ jobs:
             mingw-w64-x86_64-gcc
       - name: Build
         run: make
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: emulator
           path: emulator.exe
